@@ -47,6 +47,10 @@
     cursor: pointer;
 }
 
+.article-play-button:active{
+    opacity: 0.85;
+}
+
 .article-title-medium{
     font-size: 36px;
 }
